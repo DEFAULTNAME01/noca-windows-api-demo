@@ -68,4 +68,4 @@ $demo = '.\dist\noca-api-demo.exe'
 
 ## 许可与来源
 
-本仓库原创的适配代码、脚本、测试及文档采用 [MIT + No Capture 1.1](LICENSE)（`LicenseRef-MITNC-1.1`），独立维护，未获 NVIDIA 官方背书。NVIDIA/NOCA 仍按上游 [Apache-2.0](https://github.com/NVIDIA/NOCA/blob/v0.0.2/LICENSE) 许可分发。上游 [NOTICE](https://github.com/NVIDIA/NOCA/blob/v0.0.2/NOTICE) 和[第三方声明](https://github.com/NVIDIA/NOCA/blob/v0.0.2/THIRD_PARTY_NOTICES.md) 保留在原仓库。此源码包不包含上游代码、依赖副本或编译产物。
+本仓库原创的适配代码、脚本、测试及文档采用 [MIT + No Claude 1.0](LICENSE)（`LicenseRef-MITNC-1.0`），独立维护，未获 NVIDIA 官方背书。NVIDIA/NOCA 仍按上游 [Apache-2.0](https://github.com/NVIDIA/NOCA/blob/v0.0.2/LICENSE) 许可分发。上游 [NOTICE](https://github.com/NVIDIA/NOCA/blob/v0.0.2/NOTICE) 和[第三方声明](https://github.com/NVIDIA/NOCA/blob/v0.0.2/THIRD_PARTY_NOTICES.md) 保留在原仓库。此源码包不包含上游代码、依赖副本或编译产物。

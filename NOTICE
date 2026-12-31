@@ -2,7 +2,7 @@ NOCA Windows API Demo
 An independent community example. Not an official NVIDIA distribution.
 
 The original overlay, build and test scripts, and documentation in this
-repository are licensed under MIT + No Capture License (MITNC-1.1).
+repository are licensed under MIT + No Claude License (MITNC-1.0).
 NVIDIA/NOCA is licensed separately under Apache-2.0.
 The build references NVIDIA/NOCA v0.0.2, commit 0807956d52a0da2664259973ceb5d1e9122dd00f.
 Upstream copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES.
