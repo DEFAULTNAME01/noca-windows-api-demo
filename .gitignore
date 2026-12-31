@@ -1,0 +1,15 @@
+# Generated files, downloaded code, and local settings
+.build/
+dist/
+vendor/
+*.exe
+*.zip
+*.log
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.local.json
+config.toml
+custom_models.json
