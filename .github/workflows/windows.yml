@@ -29,4 +29,4 @@ jobs:
         run: |
           $env:GOCACHE = Join-Path $env:RUNNER_TEMP 'noca-go-build-cache'
           $env:GOMODCACHE = Join-Path $env:RUNNER_TEMP 'noca-go-module-cache'
-          .\Build.ps1
+          pwsh -NoProfile -File .\Build.ps1
